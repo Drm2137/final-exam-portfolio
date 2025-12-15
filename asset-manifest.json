@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/final-exam-portfolio/static/css/main.3982bb5f.css",
+    "main.js": "/final-exam-portfolio/static/js/main.55ac1194.js",
+    "index.html": "/final-exam-portfolio/index.html",
+    "main.3982bb5f.css.map": "/final-exam-portfolio/static/css/main.3982bb5f.css.map",
+    "main.55ac1194.js.map": "/final-exam-portfolio/static/js/main.55ac1194.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3982bb5f.css",
+    "static/js/main.55ac1194.js"
+  ]
+}
